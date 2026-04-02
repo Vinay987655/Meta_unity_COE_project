@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.siddu.streamer">
+
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="33" />
+
+    <!-- Permissions for encoding + streaming -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="com.oculus.permission.MRC"/>
+    <uses-permission android:name="com.oculus.permission.HAND_TRACKING"/>
+
+    <application android:allowBackup="false" android:label="@string/app_name">
+        <!-- Unity merges its own activity here -->
+    </application>
+</manifest>

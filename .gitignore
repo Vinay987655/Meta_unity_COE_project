@@ -1,0 +1,23 @@
+# Ignore large files
+*.zip
+*.rar
+*.7z
+*.mp4
+*.avi
+*.pt
+*.onnx
+*.bin
+
+# Unity
+Library/
+Temp/
+Build/
+Logs/
+
+# Python
+__pycache__/
+*.pyc
+
+# Data
+data/
+models/
